@@ -17,7 +17,7 @@
 Python, Pandas, NumPy, Scikit-Learn, Streamlit, Matplotlib, Seaborn, Plotly.
 
 ## Структура
-- `app.py` — веб-приложение (Streamlit)
+- `app(2).py` — веб-приложение (Streamlit)
 - `analysis.py` — полный пайплайн обучения, оценки и рекомендаций
 - `predictive_maintenance_attestation2.ipynb` — ноутбук с демонстрацией всех этапов
 - `data/predictive_maintenance_clean.csv` — датасет (17 572 наблюдения)
@@ -27,7 +27,7 @@ Python, Pandas, NumPy, Scikit-Learn, Streamlit, Matplotlib, Seaborn, Plotly.
 ## Запуск веб-приложения
 ```bash
 pip install -r requirements.txt
-streamlit run app.py
+streamlit run app(2).py
 ```
 
 Приложение показывает:
